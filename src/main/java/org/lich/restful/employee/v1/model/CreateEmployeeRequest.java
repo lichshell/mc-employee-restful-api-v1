@@ -1,4 +1,4 @@
-package org.lich.restful.employee.v1.employee;
+package org.lich.restful.employee.v1.model;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

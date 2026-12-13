@@ -1,4 +1,4 @@
-package org.lich.restful.employee.v1.employee;
+package org.lich.restful.employee.v1.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;

@@ -1,4 +1,6 @@
-package org.lich.restful.employee.v1.employee;
+package org.lich.restful.employee.v1.repo;
+
+import org.lich.restful.employee.v1.model.Employee;
 
 import java.util.List;
 import java.util.Optional;

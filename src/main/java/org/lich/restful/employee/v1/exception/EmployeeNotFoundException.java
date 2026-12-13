@@ -1,4 +1,4 @@
-package org.lich.restful.employee.v1.employee;
+package org.lich.restful.employee.v1.exception;
 
 public class EmployeeNotFoundException extends RuntimeException {
     public EmployeeNotFoundException(Long id) {
