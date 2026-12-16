@@ -21,4 +21,13 @@ Key Implementations :
 3. Prometheus metrics.	                 
 4. Grafana correlation. 
 
-Status : In progress
+Loki Data source :
+<div align="center">
+  <img src="pics/drilleddown-Logs-from-loki.jpg" width="95%" alt="bg" />
+</div>
+
+Tempo Data source :
+<div align="center">
+  <img src="pics/drilldown-traces-from-tempo.jpg" width="95%" alt="bg" />
+</div>
+Status : ☘️ In progress 
